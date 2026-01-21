@@ -1,0 +1,27 @@
+
+> temp-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1424ms
+○ Compiling / ...
+⨯ Error: Invalid src prop (https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80) on `next/image`, hostname "images.unsplash.com" is not configured under images in your `next.config.js`
+See more info: https://nextjs.org/docs/messages/next-image-unconfigured-host
+    at ignore-listed frames {
+  digest: '3853423770@E231'
+}
+ GET / 500 in 6.6s (compile: 5.9s, render: 720ms)
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.1.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1753ms
+ GET / 200 in 2.1s (compile: 1433ms, render: 693ms)
+⨯ upstream image response failed for https://images.unsplash.com/photo-1536376074432-ca7ae1742a0a?auto=format&fit=crop&w=800&q=80 404
+ GET /imovel/1 200 in 3.1s (compile: 3.0s, render: 57ms)
